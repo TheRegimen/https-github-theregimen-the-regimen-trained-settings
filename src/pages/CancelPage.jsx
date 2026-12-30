@@ -3,7 +3,6 @@ import {
   CalendarClock,
   CheckCircle2,
   Mail,
-  Phone,
   Send,
   ShieldCheck,
 } from 'lucide-react'
@@ -149,12 +148,6 @@ export function CancelPage() {
               <a href={`mailto:${business.email}`}>
                 <Mail size={18} />
                 <span>{business.email}</span>
-              </a>
-              <a href={`tel:${business.primaryPhone.number.replace(/\D/g, '')}`}>
-                <Phone size={18} />
-                <span>
-                  {business.primaryPhone.name} · {business.primaryPhone.number}
-                </span>
               </a>
             </div>
           </Reveal>

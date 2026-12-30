@@ -99,7 +99,7 @@ For new photographs:
   verified. Class times are not assumed to be business hours.
 - Keep the name, address, and phone number identical across Google Business
   Profile, social profiles, and business directories.
-- Use Emily Geels at `972-310-4674` as the canonical public business phone;
+- Use `972-310-4674` as the canonical public business phone;
   Logan Collins' number may remain where he is explicitly identified as owner.
 - Keep the sitemap and any Google indexing requests limited to the homepage.
 

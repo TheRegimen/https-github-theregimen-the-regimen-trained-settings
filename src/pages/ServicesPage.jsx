@@ -1,7 +1,6 @@
 import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { Reveal } from '../components/Reveal'
-import { ResponsiveImage } from '../components/ResponsiveImage'
 import { groupClasses } from '../data/siteData'
 
 const classHighlights = [
@@ -37,14 +36,9 @@ export function ServicesPage() {
           </div>
         </div>
 
-        <div className="services-hero__visual">
-          <ResponsiveImage
-            image={groupClasses.image}
-            alt="Members of The Regimen Trained gathering for a group class"
-            sizes="(max-width: 1080px) calc(100vw - 3rem), 52vw"
-            priority
-            style={{ objectPosition: groupClasses.imagePosition }}
-          />
+        <div className="services-hero__visual page-hero__accent" aria-hidden="true">
+          <span className="page-hero__accent-word">REGIMEN</span>
+          <span className="page-hero__accent-line" />
         </div>
       </section>
 

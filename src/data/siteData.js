@@ -1,11 +1,5 @@
 import { media } from './mediaData.js'
 
-const emilyPhone = {
-  label: 'Manager',
-  name: 'Emily Geels',
-  number: '972-310-4674',
-}
-
 export const business = {
   name: 'The Regimen Trained',
   shortName: 'The Regimen',
@@ -21,8 +15,9 @@ export const business = {
   googleMapsProfileUrl:
     'https://www.google.com/maps/place/The+Regimen+Trained/@32.9897629,-96.522357,17z/data=!3m1!4b1!4m6!3m5!1s0x864c0522139f0987:0x78f9aff803b8b12!8m2!3d32.9897584!4d-96.5197821!16s%2Fg%2F11p5hjvqjb',
   googleReviewsUrl: 'https://g.page/r/CRKLO4D_mo8HEBM/review',
-  primaryPhone: emilyPhone,
-  phones: [emilyPhone],
+  primaryPhone: {
+    number: '972-310-4674',
+  },
   socials: [
     {
       label: 'Instagram',
@@ -91,14 +86,6 @@ export const coaches = [
     imagePosition: 'center 32%',
     highlight: '5x CrossFit Games athlete',
     bio: 'Logan leads The Regimen with a coaching style built on discipline, movement quality, and steady long-term progress. The gym\'s programming philosophy and community culture both start with him.',
-  },
-  {
-    name: 'Emily Geels',
-    role: 'Manager / Coach',
-    image: media.coachEmily,
-    imagePosition: 'center 18%',
-    highlight: 'Former Division I collegiate soccer player',
-    bio: 'Emily brings a balanced, supportive coaching presence and helps members connect training to real life. Her leadership reinforces accountability, encouragement, and everyday consistency.',
   },
   {
     name: 'Jordan Adams',

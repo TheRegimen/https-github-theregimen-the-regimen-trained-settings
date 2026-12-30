@@ -48,7 +48,7 @@ Completed in the repository:
   have clear replacements; a proper 404 for removed content without one
 - Responsive images, alt text, intrinsic dimensions, and priority hero loading
 - Vercel Web Analytics, contact-form conversion events, and Speed Insights
-- Canonical public phone: Emily Geels, `972-310-4674`
+- Canonical public phone: `972-310-4674`
 - Automated SEO audit included in the production build
 - IndexNow verification and submission tooling
 
@@ -134,7 +134,7 @@ Keep the following identical everywhere:
 - Name: The Regimen Trained
 - Address: 1141 Bozman Rd, Unit 102, Wylie, TX 75098
 - Website: https://www.theregimentrained.com/
-- Primary public phone: Emily Geels, 972-310-4674
+- Primary public phone: 972-310-4674
 
 Completed profile integrations:
 

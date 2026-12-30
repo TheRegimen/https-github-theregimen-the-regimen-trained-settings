@@ -19,7 +19,6 @@ export const media = {
   logo: responsiveImage('logo', 1123, 632, [320, 640, 960]),
   coachLogan: responsiveImage('coach-logan', 1920, 2400, [480, 960, 1440]),
   groupClasses: responsiveImage('group-classes', 5712, 4284, [640, 1280, 1920]),
-  coachEmily: responsiveImage('coach-emily', 1797, 2396, [480, 800, 1200]),
   coachJordanAdams: responsiveImage(
     'coach-jordan-adams',
     600,

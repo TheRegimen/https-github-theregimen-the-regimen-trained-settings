@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { track } from '@vercel/analytics/react'
 import { Link } from 'react-router-dom'
-import { CheckCircle2, Mail, Phone, Send } from 'lucide-react'
+import { CheckCircle2, Mail, Send } from 'lucide-react'
 import { PageHero } from '../components/PageHero'
 import { Reveal } from '../components/Reveal'
 import { web3FormsAccessKey } from '../config/forms'
@@ -118,23 +118,6 @@ export function ContactPage() {
                 Best for first questions, membership interest, and coaching inquiries.
               </p>
             </Reveal>
-
-            {business.phones.map((person, index) => (
-              <Reveal key={person.number} delay={index * 0.05} className="contact-card">
-                <span className="eyebrow">{person.label}</span>
-                <h2>{person.name}</h2>
-                <a
-                  className="contact-card__link"
-                  href={`tel:${person.number.replace(/\D/g, '')}`}
-                >
-                  <Phone size={18} />
-                  <span>{person.number}</span>
-                </a>
-                <p className="contact-card__copy">
-                  Call for first-visit questions, scheduling, or membership details.
-                </p>
-              </Reveal>
-            ))}
           </div>
 
           <Reveal className="contact-form-wrap" delay={0.1}>

@@ -7,7 +7,6 @@ import {
   Mail,
   MapPinned,
   Menu,
-  Phone,
   ShieldCheck,
   X,
 } from 'lucide-react'
@@ -238,20 +237,6 @@ export function Layout() {
                   <small>{business.email}</small>
                 </span>
               </a>
-              {business.phones.map((person) => (
-                <a
-                  key={person.number}
-                  className="footer-phone"
-                  href={`tel:${person.number.replace(/\D/g, '')}`}
-                >
-                  <Phone size={16} />
-                  <span className="footer-item__text">
-                    <strong>{person.label}</strong>
-                    <small>{person.name}</small>
-                    <small>{person.number}</small>
-                  </span>
-                </a>
-              ))}
             </div>
 
             <div className="footer-stack">

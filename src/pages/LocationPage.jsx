@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Mail, MapPinned, Phone } from 'lucide-react'
+import { Mail, MapPinned } from 'lucide-react'
 import { PageHero } from '../components/PageHero'
 import { Reveal } from '../components/Reveal'
 import { business } from '../data/siteData'
@@ -36,14 +36,6 @@ export function LocationPage() {
                 <Mail size={18} />
                 <span>{business.email}</span>
               </a>
-              {business.phones.map((person) => (
-                <a key={person.number} href={`tel:${person.number.replace(/\D/g, '')}`}>
-                  <Phone size={18} />
-                  <span>
-                    {person.label}: {person.name} {person.number}
-                  </span>
-                </a>
-              ))}
             </div>
             <Link className="button" to="/contact">
               Plan Your First Visit
