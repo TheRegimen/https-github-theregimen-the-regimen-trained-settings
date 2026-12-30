@@ -1,0 +1,135 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home-1",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home-copy",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/our-community",
+      "destination": "/community",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials",
+      "destination": "/community",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/coaches",
+      "permanent": true
+    },
+    {
+      "source": "/coach-collins",
+      "destination": "/coaches",
+      "permanent": true
+    },
+    {
+      "source": "/take-action",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/coaching",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/media/community1.jpeg",
+      "destination": "/media/v1/social-home.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/media/logo.png",
+      "destination": "/media/v1/logo-960.webp",
+      "permanent": true
+    },
+    {
+      "source": "/media/coach_logan.png",
+      "destination": "/media/v1/coach-logan-1440.webp",
+      "permanent": true
+    },
+    {
+      "source": "/media/community6.jpeg",
+      "destination": "/media/v1/group-classes-1920.webp",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self' https://api.web3forms.com; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; connect-src 'self' https://api.web3forms.com https://*.vercel-insights.com; frame-src https://www.google.com https://maps.google.com; upgrade-insecure-requests"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "bingbot: noindex"
+        }
+      ]
+    },
+    {
+      "source": "/(.+)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/media/v1/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
+}

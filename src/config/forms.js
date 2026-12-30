@@ -1,0 +1,2 @@
+export const web3FormsAccessKey =
+  import.meta.env.VITE_WEB3FORMS_ACCESS_KEY?.trim() || ''
